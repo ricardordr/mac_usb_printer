@@ -4,8 +4,8 @@ description: >-
   sends raw ZPL, EPL, TSPL, PPLA or ESC/POS bytes through IOKit using FFI and
   native assets.
 version: 0.1.0
-# repository: https://github.com/<owner>/mac_usb_printer
-# issue_tracker: https://github.com/<owner>/mac_usb_printer/issues
+repository: https://github.com/ricardordr/mac_usb_printer
+issue_tracker: https://github.com/ricardordr/mac_usb_printer/issues
 topics:
   - usb
   - printer
